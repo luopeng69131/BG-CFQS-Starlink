@@ -1,6 +1,6 @@
 # BG-CFQS-Starlink
 
-**Risk-aware safe throughput forecasting for Starlink networks.**
+**Budget-guided risk calibration for safer Starlink throughput prediction.**
 
 <p align="center">
   <a href="https://arxiv.org/abs/2605.09508"><img src="https://img.shields.io/badge/arXiv-2605.09508-b31b1b.svg" alt="arXiv"></a>
@@ -9,14 +9,8 @@
   <img src="https://img.shields.io/badge/Task-Safe%20Throughput%20Forecasting-6a5acd.svg" alt="Safe throughput forecasting">
 </p>
 
-BG-CFQS implements **Budget-Guided Coarse-to-Fine Quantile Selection**, the method introduced in:
-
-> **Risk-Aware Safe Throughput Forecasting for Starlink Networks**  
-> H. Xie, C. Zhang, P. Luo, Z. Zhang, G. Yang, X. Zhang, and B. H. Soong  
-> *arXiv preprint arXiv:2605.09508*, 2026.
-
 <p align="center">
-  <img src="assets/figures/method_overview.png" width="760" alt="BG-CFQS method overview">
+  <img src="assets/figures/starlink_safe_forecasting_background.png" width="820" alt="Risk-aware safe throughput forecasting for Starlink networks">
 </p>
 
 ## Why This Repository?
@@ -34,6 +28,10 @@ This public repository contains the core BG-CFQS implementation only. Baseline i
 - **StarNet-compatible data loader**: works with processed StarNet-style throughput traces.
 
 ## Method at a Glance
+
+<p align="center">
+  <img src="assets/figures/method_overview.png" width="760" alt="BG-CFQS method overview">
+</p>
 
 BG-CFQS trains a family of lower-quantile predictors and selects the safest useful quantile:
 
