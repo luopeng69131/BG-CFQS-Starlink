@@ -3,6 +3,10 @@
 **Budget-guided risk calibration for safer Starlink throughput prediction.**
 
 <p align="center">
+  <strong>English</strong> | <a href="README.zh-CN.md">中文</a>
+</p>
+
+<p align="center">
   <a href="https://arxiv.org/abs/2605.09508"><img src="https://img.shields.io/badge/arXiv-2605.09508-b31b1b.svg" alt="arXiv"></a>
   <img src="https://img.shields.io/badge/Python-3.9%2B-blue.svg" alt="Python">
   <img src="https://img.shields.io/badge/Backbone-XGBoost-2ca25f.svg" alt="XGBoost">
