@@ -62,7 +62,7 @@ The code is lightweight and uses XGBoost quantile regression as the forecasting 
 
 ## Data
 
-The datasets are not redistributed in this repository. Please obtain the original StarNet measurements from:
+Please obtain the original StarNet measurements from:
 
 https://github.com/ConnectedSystemsLab/StarNet
 

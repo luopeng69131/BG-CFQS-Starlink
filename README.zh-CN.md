@@ -64,7 +64,7 @@ pip install -r requirements.txt
 
 ## 数据说明
 
-本仓库不重新分发 StarNet 数据集。请从 StarNet 原始项目获取数据：
+请从 StarNet 原始项目获取数据：
 
 https://github.com/ConnectedSystemsLab/StarNet
 

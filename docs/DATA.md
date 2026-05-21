@@ -1,6 +1,6 @@
 # Data Format
 
-This repository does not redistribute the StarNet datasets. Please obtain the original measurements from the StarNet project:
+Please obtain the original StarNet measurements from the StarNet project:
 
 https://github.com/ConnectedSystemsLab/StarNet
 
