@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Data and generated artifacts are intentionally excluded from the public repo.
+data/
+datasets/
+model_seq_data/
+runs/
+outputs/
+eval_wo/
+summary/
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Local/editor files.
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store

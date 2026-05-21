@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use BG-CFQS-Starlink, please cite this paper."
+title: "Risk-Aware Safe Throughput Forecasting for Starlink Networks"
+authors:
+  - family-names: "Xie"
+    given-names: "H"
+  - family-names: "Zhang"
+    given-names: "C"
+  - family-names: "Luo"
+    given-names: "P"
+  - family-names: "Zhang"
+    given-names: "Z"
+  - family-names: "Yang"
+    given-names: "G"
+  - family-names: "Zhang"
+    given-names: "X"
+  - family-names: "Soong"
+    given-names: "B. H."
+type: article
+repository-code: "https://github.com/luopeng69131/BG-CFQS-Starlink"
+abstract: "Risk-aware safe throughput forecasting for Starlink networks via Budget-Guided Coarse-to-Fine Quantile Selection."
+year: 2026
+identifiers:
+  - type: arxiv
+    value: "2605.09508"
